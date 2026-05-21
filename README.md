@@ -18,7 +18,7 @@
 ## 🛠️ Tech Stack  
 
 ### 👨‍💻 Programming Languages  
-Java | Python | C++ | JavaScript  
+Java | Python | C++ 
 
 ### 🌐 Web Development  
 HTML | CSS | JavaScript | PHP  
@@ -55,7 +55,7 @@ An innovative system aimed at digitizing and optimizing postal code management t
 ---
 
 ## 📫 Connect With Me  
-- 📧 Email: your-rdubhalkar10@gmail.com 
+- 📧 Email: rdubhalkar10@gmail.com 
 - 💼 LinkedIn: https://www.linkedin.com/in/rahul-dubhalkar-7387802b5 
 
 ---
